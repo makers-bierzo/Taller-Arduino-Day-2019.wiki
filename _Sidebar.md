@@ -9,6 +9,3 @@
 
 **PARTE 3**  
 [Introducción al IoT](https://github.com/makers-bierzo/Taller-Arduino-Day-2019/wiki/Introducci%C3%B3n-al-IoT)  
-
-[Plataformas IoT](https://github.com/makers-bierzo/Taller-Arduino-Day-2019/wiki/Plataformas-IoT)  
-
