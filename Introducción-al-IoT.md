@@ -42,9 +42,9 @@ Dejo aquí una [comparativa ente el ESP8266 y el ESP32](https://www.luisllamas.e
 
 # Plataforma IoT
 
-Ahora que tenemos el dispositivo que se conecta a Internet, parece complicado el enviar y recibir información a la red y, al menos en mi caso, lo es. Para los informáticos seguro que no.
+Ahora que tenemos el dispositivo que se conecta a Internet, parece complicado el enviar y recibir información a la red y, al menos en mi caso, lo es.  
 
-Pero existen multitud de plataformas IoT que nos facilitaran esta tarea. Yo definiría una plataforma IoT, muy básicamente,  como la aplicación Web que nos permite interactuar con dispositivos IoT de manera sencilla y segura.
+Pero existen multitud de plataformas IoT que nos facilitaran esta tarea. Yo definiría una plataforma IoT, muy básicamente, como la aplicación Web que nos permite interactuar con dispositivos IoT de manera sencilla y segura.
 
 # Internet de las cosas - IoT
 
