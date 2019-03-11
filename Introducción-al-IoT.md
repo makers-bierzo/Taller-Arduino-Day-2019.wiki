@@ -30,8 +30,8 @@ El objetivo de la placa MKR 1010 WiFi es acelerar y simplificar la creación de 
 
 La placa de desarrollo esta compuesta por el microcontrolador ARM SAMD21 Cortex-M0 de 32bit y baja potencia. Y para la comunicación WiFi tiene dos componentes principales:
 
-U-BLOX NINA-W10 Series Low Power 2.4GHz IEEE® 802.11 b/g/n Wi-Fi
-ECC508 Crypto Authentication
+- U-BLOX NINA-W10 Series Low Power 2.4GHz IEEE® 802.11 b/g/n Wi-Fi  
+- ECC508 Crypto Authentication
 
 
 La serie NINA-W10 son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.  
