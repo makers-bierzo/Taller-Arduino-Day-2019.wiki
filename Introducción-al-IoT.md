@@ -2,7 +2,7 @@
 
 Tenemos varias maneras de interactuar con un Arduino. 
 
-La más básica, con un ordenador a través de su puerto serie. Podemos recibir información en la pantalla y también podremos enviar comandos para realizar ciertas funciones.
+La más básica, con un ordenador a través de su puerto serie. Podemos recibir información en la pantalla y también podremos enviar comandos para realizar ciertas funciones usando el teclado.
 
 [Puerto Serie](https://www.luisllamas.es/arduino-puerto-serie/)
 
@@ -31,8 +31,7 @@ El objetivo de la placa MKR 1010 WiFi es acelerar y simplificar la creación de 
 La placa de desarrollo esta compuesta por el microcontrolador ARM SAMD21 Cortex-M0 de 32bit y baja potencia. Y para la comunicación WiFi tiene dos componentes principales:
 
 - U-BLOX NINA-W10 Series Low Power 2.4GHz IEEE® 802.11 b/g/n Wi-Fi  
-- ECC508 Crypto Authentication
-
+- ECC508 Crypto Authentication  
 
 La serie NINA-W10 son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.  
 [Datasheet NINA-W10](https://www.u-blox.com/en/product/nina-w10-series)
