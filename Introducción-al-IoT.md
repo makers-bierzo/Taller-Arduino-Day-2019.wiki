@@ -46,9 +46,9 @@ Ahora que tenemos el dispositivo que se conecta a Internet, parece complicado el
 
 Pero existen [multitud de plataformas](https://programarfacil.com/podcast/proyectos-iot-con-arduino/) IoT que nos facilitaran esta tarea. Yo definiría una plataforma IoT, muy básicamente, como la aplicación Web que nos permite interactuar con dispositivos IoT de manera sencilla y segura.  
 
-## Thinger: 
+## Thinger  
 
-Thinger.io (https://thinger.io/)es una plataforma de código abierto española, aunque no lo parezca al entrar en su página web. Esto no la hace mejor ni peor, pero demuestra que en España también se está apostando por este sector.
+[Thinger.io](https://thinger.io/) es una plataforma de código abierto española, aunque no lo parezca al entrar en su página web. Esto no la hace mejor ni peor, pero demuestra que en España también se está apostando por este sector.
 
 Plataformas de código abierto son todas aquellas que nos dan acceso al código sin restricciones. Podemos descargarlas e instalarlas en nuestras máquinas de forma local. 
 En su tienda podemos comprar una imagen para nuestra Rasberry pi y usar la plataforma de forma local por 10 euros.
