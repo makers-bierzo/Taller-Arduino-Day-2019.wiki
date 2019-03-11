@@ -43,9 +43,7 @@ Todas estas características hacen de esta placa la opción preferida para los p
 
 ## Otras Opciones: 
 
-Otras opciones para comunicaciones WiFi son los microcontroladores ESP8266 y ESP32. Además, con estos dispositivos no es necesario renunciar a la facilidad de uso del software Arduino (IDE) para el desarrollo y la programación de código. 
-
-Particularmente, a mi me gustan mucho estas dos placas, muy recomendables por la cantidad de información para aprender que proporciona Adafruit:
+Otras placas de desarrollo para comunicaciones WiFi, con las que también se puede usar el IDE de Arduino para la programación de código son:  
 
 Placa de desarrollo para el ESP8266:  
 [ESP8266](https://www.adafruit.com/product/2821)
@@ -53,6 +51,7 @@ Placa de desarrollo para el ESP8266:
 Placa de desarrollo para el ESP32:  
 [ESP32](https://www.adafruit.com/product/3405)
 
+Muy recomendables por la cantidad de información que proporciona Adafruit para aprender a usarlas.  
 
 # Plataforma IoT
 
