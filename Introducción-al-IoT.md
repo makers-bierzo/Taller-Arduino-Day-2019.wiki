@@ -44,7 +44,27 @@ Dejo aquí una [comparativa ente el ESP8266 y el ESP32](https://www.luisllamas.e
 
 Ahora que tenemos el dispositivo que se conecta a Internet, parece complicado el enviar y recibir información a la red y, al menos en mi caso, lo es.  
 
-Pero existen [multitud de plataformas](https://programarfacil.com/podcast/proyectos-iot-con-arduino/) IoT que nos facilitaran esta tarea. Yo definiría una plataforma IoT, muy básicamente, como la aplicación Web que nos permite interactuar con dispositivos IoT de manera sencilla y segura.
+Pero existen [multitud de plataformas](https://programarfacil.com/podcast/proyectos-iot-con-arduino/) IoT que nos facilitaran esta tarea. Yo definiría una plataforma IoT, muy básicamente, como la aplicación Web que nos permite interactuar con dispositivos IoT de manera sencilla y segura.  
+
+## Thinger: 
+
+Thinger.io (https://thinger.io/)es una plataforma de código abierto española, aunque no lo parezca al entrar en su página web. Esto no la hace mejor ni peor, pero demuestra que en España también se está apostando por este sector.
+
+Plataformas de código abierto son todas aquellas que nos dan acceso al código sin restricciones. Podemos descargarlas e instalarlas en nuestras máquinas de forma local. 
+En su tienda podemos comprar una imagen para nuestra Rasberry pi y usar la plataforma de forma local por 10 euros.
+https://thinger.io/product/raspberry-pi3-image-thinger-io-server/
+
+Tienen una documentación bastante extensa en donde podemos ver, por ejemplo, el hadware que soporta: http://docs.thinger.io/arduino/#supported-hardware
+
+
+Lo que más me atrajo de esta plataforma es la cantidad de cosas que se pueden hacer con ella, utilizando su infraestructura en la nube y con un número de dispositivos gratuitos:
+
+- Gestion de dispositivos (Devices)  
+- Base de datos (Data Buckets)  
+- Cuadro de mandos (Dashboards)  
+- Alarmas (Endpoints)  
+
+http://docs.thinger.io/console/#introduction
 
 # Internet de las cosas - IoT
 
