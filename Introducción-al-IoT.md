@@ -34,9 +34,10 @@ Todas estas características hacen de esta placa la opción preferida para los p
 
 ## Otras Opciones: 
 
-Otras placas de desarrollo, para comunicaciones WiFi muy bien documentadas, con las que también se puede usar el IDE de Arduino para la programación de código son la [Adafruit Feather HUZZAH with ESP8266](https://www.adafruit.com/product/2821) y la [Adafruit HUZZAH32](https://www.adafruit.com/product/3405). Pero, tenemos muchas mas [opciones](https://www.luisllamas.es/esp8266-nodemcu/).
+Los microcontroladores más famosos con la comunicación WiFi integrada son el ESP8266 y el ESP32. Dejo aquí una [comparativa ente ambos](https://www.luisllamas.es/comparativa-esp8266-esp32/). En este blog también encontraremos mucha información sobre Arduino y estos potentes microcontroladores.
 
-Dejo aquí una [comparativa ente el ESP8266 y el ESP32](https://www.luisllamas.es/comparativa-esp8266-esp32/). En este blog también encontraremos mucha información sobre Arduino y estos potentes microcontroladores.
+Unas placas de desarrollo para ellos, muy bien documentadas y con las que también se puede usar el IDE de Arduino para la programación de código, son la [Adafruit Feather HUZZAH with ESP8266](https://www.adafruit.com/product/2821) y la [Adafruit HUZZAH32](https://www.adafruit.com/product/3405). Pero, tenemos muchas mas [opciones](https://www.luisllamas.es/esp8266-nodemcu/).
+
 
 # Plataforma IoT
 
