@@ -35,11 +35,10 @@ La placa de desarrollo esta compuesta por el microcontrolador ARM SAMD21 Cortex-
 
 
 La serie NINA-W10 son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.  
-
-[Nina w10 series](https://www.u-blox.com/en/product/nina-w10-series)
+[Datasheet NINA-W10](https://www.u-blox.com/en/product/nina-w10-series)
 
 El Cryptochip ECC508 se encarga de la seguridad en la comunicación WiFi.  
-[ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A)
+[Datasheet ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A)
 
 Todas estas características hacen de esta placa la opción preferida para los proyectos emergentes impulsados por batería de IoT en una forma compacta.
 
@@ -53,7 +52,7 @@ Placa de desarrollo para el ESP8266:
 [ESP8266](https://www.adafruit.com/product/2821)
 
 Placa de desarrollo para el ESP32:  
-[ESP8266](https://www.adafruit.com/product/3405)
+[ESP32](https://www.adafruit.com/product/3405)
 
 
 # Plataforma IoT
