@@ -18,6 +18,43 @@ Hasta no hace mucho, esto era complicado o no se podía hacer. Sin embargo, a d�
 
 ![Dispositivo IoT](https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/dispositivo_iot.png)  
 
+Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pequeños dispositivos con microcontroladores tienen ya esa capacidad a través de varias vías de comunicación, WiFi, Bluetooth, NB-Iot, LoRa, Sigfox, .... 
+
+## Arduino MKR
+
+La familia de Arduino MKR son una serie de placas con un factor de forma diferente al de Arduino mucho más pequeño y basados todos en el microcontrolador de 32 bits de Atmel SAMD21. Estas placas están pensadas principalmente para IoT.  
+
+[Familia MKR](https://store.arduino.cc/arduino-genuino/arduino-genuino-mkr-family)
+
+El objetivo de la placa MKR 1010 WiFi es acelerar y simplificar la creación de prototipos de aplicaciones de IoT basadas en WiFi, gracias a la flexibilidad del módulo ESP32 y su bajo consumo de energía.
+
+La placa de desarrollo esta compuesta por el microcontrolador ARM SAMD21 Cortex-M0 de 32bit y baja potencia. Y para la comunicación WiFi tiene dos componentes principales:
+
+U-BLOX NINA-W10 Series Low Power 2.4GHz IEEE® 802.11 b/g/n Wi-Fi
+ECC508 Crypto Authentication
+
+
+La serie NINA-W10 son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.
+https://www.u-blox.com/en/product/nina-w10-series
+
+El Cryptochip ECC508 se encarga de la seguridad en la comunicación WiFi.  
+https://www.microchip.com/wwwproducts/en/ATECC508A
+https://www.securityartwork.es/2017/07/12/defendiendo-dispositivos-iot/
+
+Todas estas características hacen de esta placa la opción preferida para los proyectos emergentes impulsados por batería de IoT en una forma compacta.
+
+## Opciones con comunicación WIFI: 
+
+Otras opciones que podemos encontrar a nivel de hardware son los microcontroladores ESP8266 y ESP32. Además, con estos dispositivos no es necesario renunciar a la facilidad de uso del software Arduino (IDE) para el desarrollo y la programación de código. 
+
+Particularmente, a mi me gustan mucho estas dos placas de Adafruit, muy recomendable por la cantidad de información para aprender que proporcionan:
+
+Placa de desarrollo para el ESP8266:
+https://www.adafruit.com/product/2821
+
+Placa de desarrollo para el ESP32:
+https://www.adafruit.com/product/3405
+
 
 # Plataforma IoT
 
