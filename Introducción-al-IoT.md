@@ -2,13 +2,9 @@
 
 Tenemos varias maneras de interactuar con un Arduino. 
 
-La más básica, con un ordenador a través de su puerto serie. Podemos recibir información en la pantalla y también podremos enviar comandos para realizar ciertas funciones usando el teclado.
+La más básica, con un ordenador a través de su [puerto Serie](https://www.luisllamas.es/arduino-puerto-serie/). Podemos recibir información en la pantalla y también podremos enviar comandos para realizar ciertas funciones usando el teclado.
 
-[Puerto Serie](https://www.luisllamas.es/arduino-puerto-serie/)
-
-Si conectamos al Arduino un LCD, como dispositivo de salida para ver la información, y a un teclado, como dispositivo de entrada para introducir datos, lo convertimos en un equipo con funcionalidad autónoma. Es decir, lo podremos situar en cualquier lugar sin necesidad de un ordenador, siempre y cuando le suministremos energía que necesita.
-
-[Ejemplo de teclado y LCD](https://www.banggood.com/es/Keypad-Shield-Blue-Backlight-For-Arduino-Robot-LCD-1602-Board-p-79326.html?rmmds=search&cur_warehouse=CN)
+Si conectamos al Arduino un [LCD y un teclado](https://www.banggood.com/es/Keypad-Shield-Blue-Backlight-For-Arduino-Robot-LCD-1602-Board-p-79326.html?rmmds=search&cur_warehouse=CN), lo convertimos en un equipo con funcionalidad autónoma. Es decir, lo podremos situar en cualquier lugar sin necesidad de un ordenador, siempre y cuando le suministremos energía que necesita.
 
 # Dispositivos IoT
 
@@ -22,9 +18,9 @@ Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pe
 
 ## Arduino MKR
 
-La familia de Arduino MKR son una serie de placas con un factor de forma diferente al de Arduino mucho más pequeño y basados todos en el microcontrolador de 32 bits de Atmel SAMD21. Estas placas están pensadas principalmente para IoT.  
+La familia de [Arduino MKR](https://aprendiendoarduino.wordpress.com/category/mkr/) son una serie de placas con un factor de forma diferente al de Arduino mucho más pequeño y basados todos en el microcontrolador de 32 bits de Atmel SAMD21. Estas placas están pensadas principalmente para IoT.  
 
-[Familia MKR](https://aprendiendoarduino.wordpress.com/category/mkr/)
+
 
 El objetivo de la placa MKR 1010 WiFi es acelerar y simplificar la creación de prototipos de aplicaciones de IoT basadas en WiFi, gracias a la flexibilidad del módulo ESP32 y su bajo consumo de energía.
 
@@ -33,26 +29,18 @@ La placa de desarrollo esta compuesta por el microcontrolador ARM SAMD21 Cortex-
 - U-BLOX NINA-W10 Series Low Power 2.4GHz IEEE® 802.11 b/g/n Wi-Fi  
 - ECC508 Crypto Authentication  
 
-La serie NINA-W10 son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.  
-[Datasheet NINA-W10](https://www.u-blox.com/en/product/nina-w10-series)
-
-El Cryptochip ECC508 se encarga de la seguridad en la comunicación WiFi.  
-[Datasheet ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A)
+La serie [NINA-W10](https://www.u-blox.com/en/product/nina-w10-series) son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.  
+El Cryptochip [ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A) se encarga de dar mayor seguridad en la comunicación WiFi.  
 
 Todas estas características hacen de esta placa la opción preferida para los proyectos emergentes impulsados por batería de IoT en una forma compacta.
 
 ## Otras Opciones: 
 
-Otras placas de desarrollo para comunicaciones WiFi, con las que también se puede usar el IDE de Arduino para la programación de código son:  
-
-[Adafruit Feather HUZZAH with ESP8266](https://www.adafruit.com/product/2821)  
- 
-[Adafruit HUZZAH32](https://www.adafruit.com/product/3405)  
+Otras placas de desarrollo para comunicaciones WiFi, con las que también se puede usar el IDE de Arduino para la programación de código son la [Adafruit Feather HUZZAH with ESP8266](https://www.adafruit.com/product/2821) y la [Adafruit HUZZAH32](https://www.adafruit.com/product/3405).  
 
 Muy recomendables por la cantidad de información que proporciona Adafruit para aprender a usarlas.  
 
-[Comparativa ESP8266 frente a ESP32](https://www.luisllamas.es/comparativa-esp8266-esp32/)  
-En este blog también encontraremos mucha información sobre como usarlos.
+Dejo aquí una [comparativa ente el ESP8266 frente al ESP32](https://www.luisllamas.es/comparativa-esp8266-esp32/). En este blog también encontraremos mucha información sobre como usarlos.
 
 # Plataforma IoT
 
