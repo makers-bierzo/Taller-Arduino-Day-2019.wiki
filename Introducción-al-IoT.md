@@ -45,11 +45,9 @@ Todas estas características hacen de esta placa la opción preferida para los p
 
 Otras placas de desarrollo para comunicaciones WiFi, con las que también se puede usar el IDE de Arduino para la programación de código son:  
 
-Placa de desarrollo para el ESP8266:  
-[Adafruit Feather HUZZAH with ESP8266](https://www.adafruit.com/product/2821)
-
-Placa de desarrollo para el ESP32:  
-[Adafruit HUZZAH32](https://www.adafruit.com/product/3405)
+[Adafruit Feather HUZZAH with ESP8266](https://www.adafruit.com/product/2821)  
+ 
+[Adafruit HUZZAH32](https://www.adafruit.com/product/3405)  
 
 Muy recomendables por la cantidad de información que proporciona Adafruit para aprender a usarlas.  
 
