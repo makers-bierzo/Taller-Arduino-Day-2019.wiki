@@ -20,8 +20,6 @@ Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pe
 
 La familia de [Arduino MKR](https://aprendiendoarduino.wordpress.com/category/mkr/) son una serie de placas con un factor de forma diferente al de Arduino mucho más pequeño y basados todos en el microcontrolador de 32 bits de Atmel SAMD21. Estas placas están pensadas principalmente para IoT.  
 
-
-
 El objetivo de la placa MKR 1010 WiFi es acelerar y simplificar la creación de prototipos de aplicaciones de IoT basadas en WiFi, gracias a la flexibilidad del módulo ESP32 y su bajo consumo de energía.
 
 La placa de desarrollo esta compuesta por el microcontrolador ARM SAMD21 Cortex-M0 de 32bit y baja potencia. Y para la comunicación WiFi tiene dos componentes principales:
@@ -56,19 +54,19 @@ En su tienda podemos comprar una imagen para nuestra [Rasberry pi](https://thing
 Tienen una documentación bastante extensa en donde podemos ver, por ejemplo, el [hadware](http://docs.thinger.io/arduino/#supported-hardware) que soporta. 
 
 
-Lo que más me atrajo de esta plataforma es la cantidad de cosas que se pueden hacer con ella, utilizando su infraestructura en la nube y con un número de dispositivos gratuitos:
+Lo que más me atrajo de esta [plataforma](http://docs.thinger.io/console/#introduction) es la cantidad de cosas que se pueden hacer con ella, utilizando su infraestructura en la nube y con un número de dispositivos gratuitos:
 
 - Gestion de dispositivos (Devices)  
 - Base de datos (Data Buckets)  
 - Cuadro de mandos (Dashboards)  
 - Alarmas (Endpoints)  
 
-http://docs.thinger.io/console/#introduction
-
 # Internet de las cosas - IoT
 
 Ahora usemos ese dispositivo IoT para monitorizar y actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, un espejo, una aspiradora, una planta, un animal… ,cualquier cosa. 
 
-Pues entramos en lo que se denomina el Internet de las cosas o IoT, que podemos considerar como una red de objetos físicos que se conectan a Internet para intercambiar datos.
+Pues entramos de lleno en lo que se denomina el Internet de las cosas o IoT, que podemos considerar como una red de objetos físicos que se conectan a Internet para intercambiar datos.
 
-En resumen, con el Internet de las cosas, podremos interactuar con cualquier cosa, desde cualquier lugar.
+En resumen, con el Internet de las cosas, podremos interactuar con cualquier cosa, desde cualquier lugar. 
+
+
