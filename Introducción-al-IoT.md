@@ -36,25 +36,24 @@ La placa de desarrollo esta compuesta por el microcontrolador ARM SAMD21 Cortex-
 
 La serie NINA-W10 son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.  
 
-[nina w10 series](https://www.u-blox.com/en/product/nina-w10-series)
+[Nina w10 series](https://www.u-blox.com/en/product/nina-w10-series)
 
 El Cryptochip ECC508 se encarga de la seguridad en la comunicación WiFi.  
-https://www.microchip.com/wwwproducts/en/ATECC508A
-https://www.securityartwork.es/2017/07/12/defendiendo-dispositivos-iot/
+[ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A)
 
 Todas estas características hacen de esta placa la opción preferida para los proyectos emergentes impulsados por batería de IoT en una forma compacta.
 
-## Opciones con comunicación WIFI: 
+## Otras Opciones: 
 
-Otras opciones que podemos encontrar a nivel de hardware son los microcontroladores ESP8266 y ESP32. Además, con estos dispositivos no es necesario renunciar a la facilidad de uso del software Arduino (IDE) para el desarrollo y la programación de código. 
+Otras opciones para comunicaciones WiFi son los microcontroladores ESP8266 y ESP32. Además, con estos dispositivos no es necesario renunciar a la facilidad de uso del software Arduino (IDE) para el desarrollo y la programación de código. 
 
-Particularmente, a mi me gustan mucho estas dos placas de Adafruit, muy recomendable por la cantidad de información para aprender que proporcionan:
+Particularmente, a mi me gustan mucho estas dos placas, muy recomendables por la cantidad de información para aprender que proporciona Adafruit:
 
-Placa de desarrollo para el ESP8266:
-https://www.adafruit.com/product/2821
+Placa de desarrollo para el ESP8266:  
+[ESP8266](https://www.adafruit.com/product/2821)
 
-Placa de desarrollo para el ESP32:
-https://www.adafruit.com/product/3405
+Placa de desarrollo para el ESP32:  
+[ESP8266](https://www.adafruit.com/product/3405)
 
 
 # Plataforma IoT
