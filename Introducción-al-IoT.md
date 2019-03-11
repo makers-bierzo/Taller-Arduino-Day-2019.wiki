@@ -24,7 +24,7 @@ Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pe
 
 La familia de Arduino MKR son una serie de placas con un factor de forma diferente al de Arduino mucho más pequeño y basados todos en el microcontrolador de 32 bits de Atmel SAMD21. Estas placas están pensadas principalmente para IoT.  
 
-[Familia MKR](https://store.arduino.cc/arduino-genuino/arduino-genuino-mkr-family)
+[Familia MKR](https://aprendiendoarduino.wordpress.com/category/mkr/)
 
 El objetivo de la placa MKR 1010 WiFi es acelerar y simplificar la creación de prototipos de aplicaciones de IoT basadas en WiFi, gracias a la flexibilidad del módulo ESP32 y su bajo consumo de energía.
 
@@ -34,8 +34,9 @@ U-BLOX NINA-W10 Series Low Power 2.4GHz IEEE® 802.11 b/g/n Wi-Fi
 ECC508 Crypto Authentication
 
 
-La serie NINA-W10 son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.
-https://www.u-blox.com/en/product/nina-w10-series
+La serie NINA-W10 son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.  
+
+[nina w10 series](https://www.u-blox.com/en/product/nina-w10-series)
 
 El Cryptochip ECC508 se encarga de la seguridad en la comunicación WiFi.  
 https://www.microchip.com/wwwproducts/en/ATECC508A
