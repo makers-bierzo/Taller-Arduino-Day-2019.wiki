@@ -51,10 +51,9 @@ Pero existen [multitud de plataformas](https://programarfacil.com/podcast/proyec
 [Thinger.io](https://thinger.io/) es una plataforma de código abierto española, aunque no lo parezca al entrar en su página web. Esto no la hace mejor ni peor, pero demuestra que en España también se está apostando por este sector.
 
 Plataformas de código abierto son todas aquellas que nos dan acceso al código sin restricciones. Podemos descargarlas e instalarlas en nuestras máquinas de forma local. 
-En su tienda podemos comprar una imagen para nuestra Rasberry pi y usar la plataforma de forma local por 10 euros.
-https://thinger.io/product/raspberry-pi3-image-thinger-io-server/
+En su tienda podemos comprar una imagen para nuestra [Rasberry pi](https://thinger.io/product/raspberry-pi3-image-thinger-io-server/) y usar la plataforma de forma local por 10 euros.
 
-Tienen una documentación bastante extensa en donde podemos ver, por ejemplo, el hadware que soporta: http://docs.thinger.io/arduino/#supported-hardware
+Tienen una documentación bastante extensa en donde podemos ver, por ejemplo, el [hadware](http://docs.thinger.io/arduino/#supported-hardware) que soporta. 
 
 
 Lo que más me atrajo de esta plataforma es la cantidad de cosas que se pueden hacer con ella, utilizando su infraestructura en la nube y con un número de dispositivos gratuitos:
