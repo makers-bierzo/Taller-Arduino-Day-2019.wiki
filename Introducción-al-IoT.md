@@ -65,8 +65,14 @@ Lo que más me atrajo de esta [plataforma](http://docs.thinger.io/console/#intro
 
 # Internet de las cosas - IoT
 
+![Iot](https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/things-2154705_640.jpg)  
+
+Image by <a href="https://pixabay.com/es/users/geralt-9301/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=2154705">Gerd Altmann</a> from <a href="https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=2154705">Pixabay</a>
+
 Ahora, usemos ese dispositivo IoT para monitorizar y actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, una puerta, una aspiradora, una planta, una colmena, etcétera. Es decir, cualquier cosa que se nos ocurra. 
 
-Una red de cosas que se conectan a Internet para intercambiar datos, es lo que se denomina el Internet de las cosas o IoT. Y uno de sus usos, es el poder interactuar con cualquier cosa, desde cualquier lugar. 
+Una red de cosas que se conectan a Internet para intercambiar datos, es lo que se denomina el Internet de las cosas o IoT.  
+
+Y uno de sus usos, es el poder interactuar con cualquier cosa, desde cualquier lugar. 
 
 
