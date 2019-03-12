@@ -65,10 +65,8 @@ Lo que más me atrajo de esta [plataforma](http://docs.thinger.io/console/#intro
 
 # Internet de las cosas - IoT
 
-Ahora, usemos ese dispositivo IoT para monitorizar y actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, una puerta, una aspiradora, una planta, un animal… ,es decir, cualquier cosa. 
+Ahora, usemos ese dispositivo IoT para monitorizar y actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, una puerta, una aspiradora, una planta, una colmena, etcétera. Es decir, cualquier cosa. 
 
-Una red de "cosas" que se conectan a Internet para intercambiar datos, es lo que se denomina el Internet de las cosas o IoT. 
-
-En resumen, con el Internet de las cosas, podremos interactuar con cualquier cosa, desde cualquier lugar. 
+Una **red de cosas** que se conectan a Internet para intercambiar datos, es lo que se denomina el Internet de las cosas o IoT. Y uno de sus usos, es el poder interactuar con cualquier cosa, desde cualquier lugar. 
 
 
