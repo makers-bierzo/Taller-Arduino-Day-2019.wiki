@@ -62,10 +62,11 @@ Lo que más me atrajo de esta [plataforma](http://docs.thinger.io/console/#intro
 - Base de datos (Data Buckets)  
 - Cuadro de mandos (Dashboards)  
 - Alarmas (Endpoints)  
+- Comunicación entre dispositivos   
 
 # Internet de las cosas - IoT
 
-Ahora usemos ese dispositivo IoT para monitorizar y actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, un espejo, una aspiradora, una planta, un animal… ,cualquier cosa. 
+Ahora usemos ese dispositivo IoT para monitorizar y actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, una puerta, una aspiradora, una planta, un animal… ,es decir, cualquier cosa. 
 
 Pues entramos de lleno en lo que se denomina el Internet de las cosas o IoT, que podemos considerar como una red de objetos físicos que se conectan a Internet para intercambiar datos.
 
