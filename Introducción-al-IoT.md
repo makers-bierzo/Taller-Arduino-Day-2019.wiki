@@ -2,7 +2,7 @@
 
 Tenemos varias maneras de interactuar con un Arduino. 
 
-La más básica, con un ordenador a través de su [puerto Serie](https://www.luisllamas.es/arduino-puerto-serie/). Podemos recibir información en la pantalla y también podremos enviar comandos para realizar ciertas funciones usando el teclado.
+Desde el momento que conectamos nuestro ordenador a un Arduino usamos el [puerto Serie](https://www.luisllamas.es/arduino-puerto-serie/). A través de él, podremos recibir información en la pantalla y también podremos enviar comandos para realizar ciertas funciones usando el teclado.
 
 Si conectamos al Arduino un [LCD y un teclado](https://www.banggood.com/es/Keypad-Shield-Blue-Backlight-For-Arduino-Robot-LCD-1602-Board-p-79326.html?rmmds=search&cur_warehouse=CN), lo convertimos en un equipo con funcionalidad autónoma. Es decir, lo podremos situar en cualquier lugar sin necesidad de un ordenador, siempre y cuando le suministremos energía que necesita.
 
