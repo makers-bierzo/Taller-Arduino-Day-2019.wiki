@@ -39,12 +39,11 @@ El Cryptochip [ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A) se en
 Todas estas características hacen de esta placa la opción preferida para los proyectos emergentes impulsados por batería de IoT en una forma compacta.
 
 
-
 # Plataforma IoT
 
 Ahora que tenemos el dispositivo que se conecta a Internet, parece complicado el enviar y recibir información a la red y, al menos en mi caso, lo es.  
 
-Pero existen [multitud de plataformas](https://programarfacil.com/podcast/proyectos-iot-con-arduino/) IoT que nos facilitaran esta tarea. Yo definiría una plataforma IoT, muy básicamente, como la aplicación Web que nos permite interactuar con dispositivos IoT de manera sencilla y segura.  
+Pero existen [multitud de plataformas](http://pdacontroles.com/esp8266-plataformas-iot/) IoT que nos facilitaran esta tarea. Yo definiría una plataforma IoT, muy básicamente, como la aplicación Web que nos permite interactuar con dispositivos IoT de manera sencilla y segura.  
 
 ## Thinger  
 
