@@ -49,9 +49,9 @@ Pero existen [multitud de plataformas](http://pdacontroles.com/esp8266-plataform
 
 [Thinger.io](https://thinger.io/) es una plataforma de código abierto española, aunque no lo parezca al entrar en su página web. Ojalá que pronto hagan una versión de esta página en español.
 
-Plataformas de código abierto son todas aquellas que nos dan acceso al código sin restricciones. Podemos descargarlas e instalarlas en nuestras máquinas de forma local.  
+Una plataforma de código abierto es aquella que nos da acceso al código sin restricciones. Podemos descargarla e instalarla en nuestra máquina de forma local.  
  
-En su tienda podemos comprar una imagen para nuestra [Rasberry pi](https://thinger.io/product/raspberry-pi3-image-thinger-io-server/) y usar la plataforma de forma local por 10 euros.
+En su tienda podemos comprar una imagen para nuestra [Rasberry pi](https://thinger.io/product/raspberry-pi3-image-thinger-io-server/) y usar la plataforma de forma local por unos 10 euros.
 
 Tienen una documentación bastante extensa en donde podemos ver, por ejemplo, el [hadware](http://docs.thinger.io/arduino/#supported-hardware) que soporta. 
 
