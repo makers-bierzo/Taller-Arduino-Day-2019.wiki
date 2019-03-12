@@ -47,7 +47,7 @@ Pero existen [multitud de plataformas](http://pdacontroles.com/esp8266-plataform
 
 ## Thinger  
 
-[Thinger.io](https://thinger.io/) es una plataforma de código abierto española, aunque no lo parezca al entrar en su página web. Es una pena que no tenga una versión de la página en español.
+[Thinger.io](https://thinger.io/) es una plataforma de código abierto española, aunque no lo parezca al entrar en su página web. Ojalá que pronto hagan una versión de esta página en español.
 
 Plataformas de código abierto son todas aquellas que nos dan acceso al código sin restricciones. Podemos descargarlas e instalarlas en nuestras máquinas de forma local.  
  
