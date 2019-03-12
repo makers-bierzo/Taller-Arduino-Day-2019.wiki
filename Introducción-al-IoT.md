@@ -20,7 +20,7 @@ Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pe
 
 Los microcontroladores más famosos en el mundo maker, con la comunicación WiFi integrada, son el ESP8266 y el ESP32. Dejo aquí una [comparativa ente ambos](https://www.luisllamas.es/comparativa-esp8266-esp32/). En este blog también encontraremos mucha información sobre Arduino y estos potentes microcontroladores.
 
-Unas placas de desarrollo para ellos, muy bien documentadas y con las que también se puede usar el IDE de Arduino para la programación de código, son la [Adafruit Feather HUZZAH with ESP8266](https://www.adafruit.com/product/2821) y la [Adafruit HUZZAH32](https://www.adafruit.com/product/3405). Pero, tenemos muchas mas [opciones](https://www.luisllamas.es/esp8266-nodemcu/).  
+Unas placas de desarrollo para ellos, muy bien documentadas y con las que también se puede usar el IDE de Arduino para la programación de código, son la [Adafruit Feather HUZZAH con ESP8266](https://www.adafruit.com/product/2821) y la [Adafruit HUZZAH32](https://www.adafruit.com/product/3405). Pero, tenemos muchas mas [opciones](https://www.luisllamas.es/esp8266-nodemcu/).  
 
 ## Arduino MKR
 
