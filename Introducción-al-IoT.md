@@ -1,6 +1,6 @@
 # Introducción. 
 
-<p align="justify">
+<p align="center">
 Tenemos varias maneras de interactuar con un Arduino. 
 
 Desde el momento que conectamos nuestro ordenador a un Arduino para programarlo, usamos el [puerto Serie](https://www.luisllamas.es/arduino-puerto-serie/). A través de él, podremos recibir información en la pantalla y también podremos enviar comandos para realizar ciertas funciones usando el teclado.
