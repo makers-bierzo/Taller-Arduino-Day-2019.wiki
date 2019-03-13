@@ -70,8 +70,6 @@ Lo que más me atrajo de esta [plataforma](http://docs.thinger.io/console/#intro
 <img width="598" height="398" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/things-2154705_640.jpg">
 </p>
 
-![Iot](https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/things-2154705_640.jpg)  
-
 Imagen de <a href="https://pixabay.com/es/users/geralt-9301/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=2154705">Gerd Altmann</a> desde <a href="https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=2154705">Pixabay</a>
 
 Ahora, usemos ese dispositivo IoT para monitorizar y/o actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, una puerta, una aspiradora, una planta, una colmena, etcétera. Es decir, cualquier cosa que se nos ocurra. 
