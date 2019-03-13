@@ -1,20 +1,31 @@
 # Introducción. 
 
+<p align="justify">
 Tenemos varias maneras de interactuar con un Arduino. 
 
 Desde el momento que conectamos nuestro ordenador a un Arduino para programarlo, usamos el [puerto Serie](https://www.luisllamas.es/arduino-puerto-serie/). A través de él, podremos recibir información en la pantalla y también podremos enviar comandos para realizar ciertas funciones usando el teclado.
 
 Si conectamos al Arduino un [LCD y un teclado](https://www.banggood.com/es/Keypad-Shield-Blue-Backlight-For-Arduino-Robot-LCD-1602-Board-p-79326.html?rmmds=search&cur_warehouse=CN), lo convertimos en un equipo con funcionalidad autónoma. Es decir, lo podremos situar en cualquier lugar sin necesidad de un ordenador, siempre y cuando le suministremos energía que necesita.
+</p>
 
 # Dispositivos IoT
 
-Si además de llevarlo a cualquier sitio, queremos interactuar con él desde cualquier sitio, tendremos que dotar a nuestro Arduino de un módulo de comunicación que permita conectarlo a Internet. 
+<p align="justify">
+
+Si además de llevarlo a cualquier sitio, queremos interactuar con él desde cualquier sitio, tendremos que dotar a nuestro Arduino de un módulo de comunicación que permita conectarlo a Internet.  
 
 Hasta no hace mucho, esto era complicado o no se podía hacer. Sin embargo, a día de hoy conseguir un microcontrolador con un módulo WiFi o Bluetooth integrado es una tarea sencilla y barata. Esos módulos nos permiten conectarnos a un Router o un Teléfono Inteligente y desde ellos a Internet. 
 
-![Arduino iot````](https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/dispositivo_iot.png)
-
 Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pequeños dispositivos con microcontroladores tienen ya esa capacidad a través de varias vías de comunicación, WiFi, Bluetooth, NB-Iot, LoRa, Sigfox, .... 
+
+</p>
+
+<p align="center">
+<img width="153" height="368" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/dispositivo_iot.png">
+</p>
+
+
+
 
 ## Microcontroladores WiFi 
 
