@@ -67,7 +67,7 @@ Lo que más me atrajo de esta [plataforma](http://docs.thinger.io/console/#intro
 # Internet de las cosas - IoT
 
 <p align="center">
-<img width="153" height="368" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/things-2154705_640.jpg">
+<img width="598" height="398" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/things-2154705_640.jpg">
 </p>
 
 ![Iot](https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/things-2154705_640.jpg)  
