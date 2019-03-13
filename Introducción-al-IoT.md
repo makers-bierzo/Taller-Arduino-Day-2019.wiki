@@ -8,22 +8,15 @@ Si conectamos al Arduino un [LCD y un teclado](https://www.banggood.com/es/Keypa
 
 # Dispositivos IoT
 
-<p align="justify">
-
 Si además de llevarlo a cualquier sitio, queremos interactuar con él desde cualquier sitio, tendremos que dotar a nuestro Arduino de un módulo de comunicación que permita conectarlo a Internet.  
 
 Hasta no hace mucho, esto era complicado o no se podía hacer. Sin embargo, a día de hoy conseguir un microcontrolador con un módulo WiFi o Bluetooth integrado es una tarea sencilla y barata. Esos módulos nos permiten conectarnos a un Router o un Teléfono Inteligente y desde ellos a Internet. 
 
 Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pequeños dispositivos con microcontroladores tienen ya esa capacidad a través de varias vías de comunicación, WiFi, Bluetooth, NB-Iot, LoRa, Sigfox, .... 
 
-</p>
-
 <p align="center">
 <img width="153" height="368" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/dispositivo_iot.png">
 </p>
-
-
-
 
 ## Microcontroladores WiFi 
 
@@ -46,7 +39,6 @@ La serie [NINA-W10](https://www.u-blox.com/en/product/nina-w10-series) son módu
 El Cryptochip [ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A) se encarga de dar mayor seguridad en la comunicación WiFi.  
 
 Todas estas características, hacen de esta placa la opción preferida para los proyectos IoT, alimentados por batería con un tamaño compacto.
-
 
 # Plataforma IoT
 
@@ -74,11 +66,15 @@ Lo que más me atrajo de esta [plataforma](http://docs.thinger.io/console/#intro
 
 # Internet de las cosas - IoT
 
+<p align="center">
+<img width="153" height="368" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/things-2154705_640.jpg">
+</p>
+
 ![Iot](https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/things-2154705_640.jpg)  
 
 Imagen de <a href="https://pixabay.com/es/users/geralt-9301/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=2154705">Gerd Altmann</a> desde <a href="https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=2154705">Pixabay</a>
 
-Ahora, usemos ese dispositivo IoT para monitorizar y actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, una puerta, una aspiradora, una planta, una colmena, etcétera. Es decir, cualquier cosa que se nos ocurra. 
+Ahora, usemos ese dispositivo IoT para monitorizar y/o actuar sobre cosas. Una cosa puede ser una bombilla, un coche, una maquina, una puerta, una aspiradora, una planta, una colmena, etcétera. Es decir, cualquier cosa que se nos ocurra. 
 
 Una red de cosas que se conectan a Internet para intercambiar datos, es lo que se denomina el Internet de las cosas o IoT.  
 
