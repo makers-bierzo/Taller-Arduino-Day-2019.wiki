@@ -12,12 +12,6 @@ Si además de llevarlo a cualquier sitio, queremos interactuar con él desde cua
 
 Hasta no hace mucho, esto era complicado o no se podía hacer. Sin embargo, a día de hoy conseguir un microcontrolador con un módulo WiFi o Bluetooth integrado es una tarea sencilla y barata. Esos módulos nos permiten conectarnos a un Router o un Teléfono Inteligente y desde ellos a Internet. 
 
-Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pequeños dispositivos con microcontroladores tienen ya esa capacidad a través de varias vías de comunicación, WiFi, Bluetooth, NB-Iot, LoRa, Sigfox, .... 
-
-<p align="center">
-<img width="153" height="368" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/dispositivo_iot.png">
-</p>
-
 ## Microcontroladores WiFi 
 
 Los microcontroladores más famosos en el mundo maker, con la comunicación WiFi integrada, son el [ESP8266](https://www.luisllamas.es/esp8266/) y el [ESP32](https://www.luisllamas.es/esp32/). Dejo aquí una [comparativa ente ambos](https://www.luisllamas.es/comparativa-esp8266-esp32/). En este blog también encontraremos mucha más información sobre Arduino y estos potentes microcontroladores.
@@ -30,15 +24,18 @@ La familia de [Arduino MKR](https://aprendiendoarduino.wordpress.com/category/mk
 
 El objetivo de la placa MKR 1010 WiFi es acelerar y simplificar la creación de prototipos de aplicaciones de IoT basadas en WiFi, gracias a la flexibilidad del módulo ESP32 y a su bajo consumo de energía.
 
-Para la comunicación WiFi tiene dos componentes principales:
+Para la comunicación WiFi tiene dos componentes principales:  
 
-- U-BLOX NINA-W10 Series Low Power 2.4GHz IEEE® 802.11 b/g/n Wi-Fi  
-- ECC508 Crypto Authentication  
+- La serie U-BLOX [NINA-W10](https://www.u-blox.com/en/product/nina-w10-series) son módulos multiradio (Wi-Fi y Bluetooth) independientes,pequeños y de bajo consumo.  
+- El Cryptochip [ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A) se encarga de dar mayor seguridad en la comunicación WiFi.  
 
-La serie [NINA-W10](https://www.u-blox.com/en/product/nina-w10-series) son módulos multiradio (Wi-Fi y Bluetooth) independientes y pequeños.  
-El Cryptochip [ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A) se encarga de dar mayor seguridad en la comunicación WiFi.  
+Todas estas características, hacen de esta placa la opción preferida para los proyectos IoT, alimentados por batería con un tamaño compacto.  
 
-Todas estas características, hacen de esta placa la opción preferida para los proyectos IoT, alimentados por batería con un tamaño compacto.
+Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pequeños dispositivos con microcontroladores tienen ya esa capacidad a través de varias vías de comunicación, WiFi, Bluetooth, NB-Iot, LoRa, Sigfox, .... 
+
+<p align="center">
+<img width="153" height="368" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/dispositivo_iot.png">
+</p>
 
 # Plataforma IoT
 
