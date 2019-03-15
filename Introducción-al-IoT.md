@@ -71,6 +71,11 @@ Ahora, usemos ese dispositivo IoT para monitorizar y/o actuar sobre cosas. Una c
 
 Una red de cosas que se conectan a Internet para intercambiar datos, es lo que se denomina el Internet de las cosas o IoT.  
 
-Y uno de sus usos, es el poder interactuar con cualquier cosa, desde cualquier lugar. Pero existen muchos [más](https://programarfacil.com/podcast/aplicaciones-del-iot-reales/).
+Y uno de sus usos, es el poder interactuar con cualquier cosa, desde cualquier lugar. Pero existen muchos [más](https://programarfacil.com/podcast/aplicaciones-del-iot-reales/).  
 
+## Estructura IoT
+
+<p align="center">
+<img width="500" height="501" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/estructura_iot.png">
+</p>
 
