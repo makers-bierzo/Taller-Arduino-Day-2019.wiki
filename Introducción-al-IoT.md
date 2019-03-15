@@ -49,7 +49,7 @@ En su tienda podemos comprar una imagen para nuestra [Rasberry pi](https://thing
 
 Tienen una documentación bastante extensa en donde podemos ver, por ejemplo, el [hadware](http://docs.thinger.io/arduino/#supported-hardware) que soporta y como hacer [programas](http://docs.thinger.io/arduino/#coding). 
 
-Se puede utilizar su infraestructura en la nube, con un dos [dispositivos](https://thinger.io/pricing/) gratuitos y todas estas funciones:  
+Se puede utilizar su infraestructura en la nube, con dos [dispositivos](https://thinger.io/pricing/) gratuitos y todas estas funciones:  
 
 - Gestion de dispositivos (Devices)  
 - Base de datos (Data Buckets)  
