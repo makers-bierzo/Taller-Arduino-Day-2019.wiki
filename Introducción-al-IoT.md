@@ -47,7 +47,7 @@ Una plataforma de [código abierto](https://github.com/thinger-io) es aquella qu
  
 En su tienda podemos comprar una imagen para nuestra [Rasberry pi](https://thinger.io/product/raspberry-pi3-image-thinger-io-server/) y usar la plataforma de forma local por unos 10 euros.
 
-Tienen una documentación bastante extensa en donde podemos ver, por ejemplo, el [hadware](http://docs.thinger.io/arduino/#supported-hardware) que soporta. 
+Tienen una documentación bastante extensa en donde podemos ver, por ejemplo, el [hadware](http://docs.thinger.io/arduino/#supported-hardware) que soporta y como hacer [programas](http://docs.thinger.io/arduino/#coding). 
 
 Utilizando su infraestructura en la nube, con un número de [dispositivos](https://thinger.io/pricing/) gratuitos, se pueden realizar todas estas funciones:  
 
