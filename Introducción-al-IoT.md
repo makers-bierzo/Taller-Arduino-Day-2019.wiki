@@ -20,16 +20,12 @@ Unas placas de desarrollo para ellos, muy bien documentadas y con las que tambi�
 
 ## Arduino MKR
 
-La familia de [Arduino MKR](https://aprendiendoarduino.wordpress.com/category/mkr/) son una serie de placas con un factor de forma diferente al de un Arduino Uno, mucho más pequeñas y basadas todas en el microcontrolador de 32 bits de Atmel SAMD21 Cortex-M0 de 32bit y baja potencia. Estas placas están pensadas principalmente para IoT.  
-
-El objetivo de la placa MKR 1010 WiFi es acelerar y simplificar la creación de prototipos de aplicaciones de IoT basadas en WiFi, gracias a la flexibilidad del módulo ESP32 y a su bajo consumo de energía.
+La familia de [Arduino MKR](https://aprendiendoarduino.wordpress.com/category/mkr/) son una serie de placas pensadas principalmente para IoT.  
 
 Para la comunicación WiFi tiene dos componentes principales:  
 
 - La serie U-BLOX [NINA-W10](https://www.u-blox.com/en/product/nina-w10-series) son módulos multiradio (Wi-Fi y Bluetooth) independientes,pequeños y de bajo consumo.  
-- El Cryptochip [ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A) se encarga de dar mayor seguridad en la comunicación WiFi.  
-
-Todas estas características, hacen de esta placa la opción preferida para los proyectos IoT, alimentados por batería con un tamaño compacto.  
+- El Cryptochip [ECC508](https://www.microchip.com/wwwproducts/en/ATECC508A) se encarga de dar mayor seguridad en la comunicación WiFi.    
 
 Ya no sólo los ordenadores o los teléfonos móviles se conectan a Internet. Pequeños dispositivos con microcontroladores tienen ya esa capacidad a través de varias vías de comunicación, WiFi, Bluetooth, NB-Iot, LoRa, Sigfox, .... 
 
