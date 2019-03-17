@@ -106,26 +106,27 @@ Y uno de sus usos, es el poder interactuar con cualquier cosa, desde cualquier l
 
 ## Segundo ejemplo
 
-Instalar librería DHT de Adafruit con Library Manager
+1. Instalar librería DHT de Adafruit con Library Manager
 
-Instalar librería Adafruit_sensor con librería zip
+2. Instalar librería Adafruit_sensor con librería zip
 
-Explicación del código y volcado.
-
-Breve explicación de recursos de entrada y recursos de salida
-
-PASO_1: Enlace directo a los programas.
+3. Cargar el ejemplo. Enlace directo a los programas.
 https://github.com/makers-bierzo/Taller-Arduino-Day-2019/tree/master/Parte_3/Source
 
-PASO_2: Enlace directo a los recursos
-
+4. Enlace directo a los recursos
 https://github.com/makers-bierzo/Taller-Arduino-Day-2019/tree/master/Parte_3/Recursos
 
-Crear el Dashboard
-Añadir los elementos
+5. Crear el Dashboard 
+http://docs.thinger.io/console/#dashboards
+
+6. Añadir Widget
+http://docs.thinger.io/console/#dashboards-add-a-display-widget
+
+# Enlaces de interes  
+
+
 
 Objetos conectados en la hora maker:
-
 https://www.youtube.com/playlist?list=PLpkTjX0NHWlaoewtgqKyI5CrpdRdzxsXB
 
 
