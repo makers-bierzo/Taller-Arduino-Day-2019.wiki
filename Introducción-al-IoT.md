@@ -79,3 +79,53 @@ Y uno de sus usos, es el poder interactuar con cualquier cosa, desde cualquier l
 <img width="500" height="501" src="https://raw.githubusercontent.com/makers-bierzo/Taller-Arduino-Day-2019/master/Parte_3/Imagenes/estructura_iot.png">
 </p>
 
+# Pasos realizados 
+
+## Primer ejemplo  
+
+1. Crear la cuenta Thinger.io con una cuenta de correo  
+2. Crear el dispositivo, necesario para los volcar los programas  
+
+>Estos son los elementos que necesitaremos para cualquier programa con Thinger.io.  
+>define USERNAME "your_user_name"  
+>define DEVICE_ID "your_device_id"  
+>define DEVICE_CREDENTIAL "your_device_credential" 
+
+3. Instalación del arduino IDE - Versión 1.8.8  
+4. Instalación de la placa MKR1010 en el gestor de tarjetas - Versión 1.6.20  
+>https://www.arduino.cc/en/Guide/MKRWiFi1010
+
+5. Instalación de la Libreria WiFiNINA
+>Programa - Incluir libreria - Administrar Bibliotecas - Versión 1.3.0
+
+6. Instalación de la Librería de Thinger.io
+>Programa - Incluir libreria - Administrar Bibliotecas - Buscar WiFiNINA - Versión 2.9.2
+
+7. Cargamos el ejemplo  
+>https://thinger.io/new-integration-arduino-mkr-1010-wifi/
+
+## Segundo ejemplo
+
+Instalar librería DHT de Adafruit con Library Manager
+
+Instalar librería Adafruit_sensor con librería zip
+
+Explicación del código y volcado.
+
+Breve explicación de recursos de entrada y recursos de salida
+
+PASO_1: Enlace directo a los programas.
+https://github.com/makers-bierzo/Taller-Arduino-Day-2019/tree/master/Parte_3/Source
+
+PASO_2: Enlace directo a los recursos
+
+https://github.com/makers-bierzo/Taller-Arduino-Day-2019/tree/master/Parte_3/Recursos
+
+Crear el Dashboard
+Añadir los elementos
+
+Objetos conectados en la hora maker:
+
+https://www.youtube.com/playlist?list=PLpkTjX0NHWlaoewtgqKyI5CrpdRdzxsXB
+
+
