@@ -110,23 +110,27 @@ Y uno de sus usos, es el poder interactuar con cualquier cosa, desde cualquier l
 
 2. Instalar librería Adafruit_sensor con librería zip
 
-3. Cargar el ejemplo. Enlace directo a los programas.
-https://github.com/makers-bierzo/Taller-Arduino-Day-2019/tree/master/Parte_3/Source
+3. Cargar el ejemplo. Enlace directo a los programas.  
+>https://github.com/makers-bierzo/Taller-Arduino-Day-2019/tree/master/Parte_3/Source
 
-4. Enlace directo a los recursos
-https://github.com/makers-bierzo/Taller-Arduino-Day-2019/tree/master/Parte_3/Recursos
+4. Enlace directo a los recursos  
+>https://github.com/makers-bierzo/Taller-Arduino-Day-2019/tree/master/Parte_3/Recursos
 
-5. Crear el Dashboard 
-http://docs.thinger.io/console/#dashboards
+5. Crear el Dashboard  
+>http://docs.thinger.io/console/#dashboards
 
-6. Añadir Widget
-http://docs.thinger.io/console/#dashboards-add-a-display-widget
+6. Añadir Widget  
+>http://docs.thinger.io/console/#dashboards-add-a-display-widget
 
 # Enlaces de interes  
 
+Blog de Luis Llamas  
+>https://www.luisllamas.es/
 
+Blog de Luis del Valle  
+https://programarfacil.com/
 
-Objetos conectados en la hora maker:
-https://www.youtube.com/playlist?list=PLpkTjX0NHWlaoewtgqKyI5CrpdRdzxsXB
+Objetos conectados en la hora maker  
+>https://www.youtube.com/playlist?list=PLpkTjX0NHWlaoewtgqKyI5CrpdRdzxsXB
 
 
